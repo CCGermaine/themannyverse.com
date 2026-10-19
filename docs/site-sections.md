@@ -1,3 +1,5 @@
+> This page describes the old Vite site. The site is plain files now. Read README.md. Pushing `main` publishes it. Do not run npm.
+
 # themannyverse.com — Sections
 
 Four pages, prerendered from `content/`. One h1 on each page. Dark mode follows the operating system. The header control can pin light or dark, and that choice is kept in the browser. With JavaScript off, the system setting alone decides, and the control is not shown.

@@ -1,3 +1,5 @@
+> This page describes the old Vite site. The site is plain files now. Read README.md. Pushing `main` publishes it. Do not run npm.
+
 # Deployment Notes
 
 ## Status

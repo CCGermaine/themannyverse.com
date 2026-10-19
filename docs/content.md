@@ -1,3 +1,5 @@
+> This page describes the old Vite site. The site is plain files now. Read README.md. Pushing `main` publishes it. Do not run npm.
+
 # Content
 
 The site reads four files. Edit them on GitHub. There is no second copy of the game list in this doc, so this page cannot drift from the data.

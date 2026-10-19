@@ -1,21 +1,58 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Mannyverse · Online Tabletop Games with GM Manny</title>
+<meta name="description" content="Weekly online Shadowdark, Mothership, and Mythic Bastionland with GM Manny. Strange mysteries, hand-drawn maps, and a community to come home to.">
+<link rel="canonical" href="https://themannyverse.com/">
+<meta property="og:title" content="The Mannyverse · Online Tabletop Games with GM Manny">
+<meta property="og:description" content="Weekly online Shadowdark, Mothership, and Mythic Bastionland with GM Manny. Strange mysteries, hand-drawn maps, and a community to come home to.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://themannyverse.com/">
+<meta property="og:image" content="https://themannyverse.com/og/og-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Colored-pencil, ink-hatched portrait of Dolg, a pale green-blue humanoid with a tall rust-orange conical cap, drooping mossy-green hair, pointed ears, and mismatched eyes, one blue and one violet. Heavy-lidded and unimpressed, he rests his chin on a thick hand inside a black circle outline. Beside him: &quot;The Mannyverse. Some games feel cozy. Some feel awful in the best way.&quot;">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#000000">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<!--render:head:home-->
-<link rel="preload" href="/fonts/grenze-gotisch-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/atkinson-hyperlegible-next-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
-<script>try{var t=localStorage.getItem("mv-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
-<link rel="stylesheet" href="/src/style.css">
+<link rel="preload" href="/fonts/im-fell-english-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+try {
+  var t = localStorage.getItem("mv-theme");
+  if (t === "light" || t === "dark" || t === "auto") document.documentElement.setAttribute("data-theme", t);
+} catch (e) {}
+</script>
+<link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
-<!--render:header-->
-<main id="main">
-<!--render:home-->
-</main>
-<!--render:footer-->
-<script type="module" src="/src/main.js"></script>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+  <div class="sidebar-col">
+    <div class="sidebar">
+      <a class="wordmark" id="wordmark" href="#/manny">
+        <span class="mark-short" id="mark-short" aria-hidden="true">M</span>
+        <span class="mark-long" id="mark-long">The Mannyverse</span>
+      </a>
+      <nav aria-label="GMs">
+        <ul class="gm-list" id="gm-list"></ul>
+      </nav>
+      <div class="sidebar-foot">
+        <button type="button" class="theme-toggle" id="theme-toggle">Dark</button>
+        <div id="foot-links"></div>
+      </div>
+    </div>
+  </div>
+  <main id="main">
+    <article class="panel"><p class="muted">Loading…</p></article>
+    <noscript><article class="panel"><h1>The Mannyverse</h1><p>This page needs JavaScript to show the GM list.</p></article></noscript>
+  </main>
+</div>
+<script src="/js/vendor/purify.min.js"></script>
+<script src="/js/vendor/marked.min.js"></script>
+<script src="/js/app.js"></script>
 </body>
 </html>

@@ -3,25 +3,18 @@
 Personal site for GM Manny, live at https://themannyverse.com.
 
 ## Stack
-Vite 8, plain JS, no framework. Four pages are prerendered from content files: Home, Games, Art & Zines, and a 404. Node 22. Tests use `node --test`.
+Plain static files. No build, no framework, no npm. GitHub Pages serves this folder. The owner edits `content/gms/*.md`.
 
 ## Commands
-- Dev: `npm install && npm run dev` (http://localhost:5173).
-- Check: `npm run check`. Build: `npm run build`. Test: `npm test`.
+Preview from this folder: `python -m http.server` then open http://localhost:8000. Opening `index.html` as a file leaves the page empty.
+
+Parser checks: `node --test`.
 
 ## Content
-Games, zines and gallery art are edited only in `content/list.json`. Site copy is `content/site.json`. Links are `content/links.json`. The about line is `content/about.md`. `npm run check` validates. The build fails on bad content. See `docs/content.md`.
-
-Visible copy comes only from Quill's copy deck. Never invent copy.
-
-Only art on the allowed list in `docs/content.md`. Never the forbidden list. No AI images.
-
-Colours only through the theme tokens in `src/style.css`. Never a raw hex in component CSS.
-
-Visual reference: `docs/site-sections.md` plus the M4 shots (390 and 1440, light and dark).
+One Markdown file per GM in `content/gms/`. Sidebar order is `content/gms/order.txt`. Site name, accent, default theme, and the footer links are `content/site.json`. See README.md. Do not invent visible copy. Do not fill in the stub GM files.
 
 ## Git
-Work on a branch. `main` deploys. Push only when the brief says. Never force-push. Never run `gh workflow run`.
+Work on a branch. `main` deploys. Push `main` only when the owner approves. Never force-push. Never run `gh workflow run`. There is no CNAME file. Do not add one, and do not change the GitHub Pages custom domain.
 
 ## Verify
-Build with `npm run build` (copy slots are filled; `ALLOW_LOREM=1` is only for local drafts). Preview in the background (`npx vite preview --port 4173 --strictPort`). Playwright at 390 and 1440, light and dark, with a 60 second timeout on each action and `timeout 300` around the run. No horizontal scroll. Stop the server.
+Serve the folder and check 1440, 900, and 390, in dark and light. No horizontal scroll. A broken GM file must log a console error and leave the other GMs up.
