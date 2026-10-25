@@ -23,10 +23,10 @@ Weekly online Shadowdark, Mothership, and Mythic Bastionland. Strange mysteries,
 
 ## Games
 
-### Mythic Bastionland | New Company Forming
+### Mythic Bastionland | $5 One-Shot | Learn-to-Play
 - System: Mythic Bastionland
 - When: Sat, 8:00 AM MYT
-- Price: $15
+- Price: $5
 - Status: Open seats
 - Held on: [StartPlaying](https://startplaying.games/adventure/cmuii6bsh00fzl504ak9smaip?ref=cleydacnf0001mj085hsj86k0)
 

@@ -12,7 +12,6 @@
   --border: #2f3336;
   --text: #e7e9ea;
   --muted: #71767b;
-  --pill: rgba(231, 233, 234, 0.1);
   --on-accent: #0f1419;
   color-scheme: dark;
   background: var(--bg);
@@ -26,7 +25,6 @@
   --border: #eff3f4;
   --text: #0f1419;
   --muted: #536471;
-  --pill: rgba(15, 20, 25, 0.1);
   color-scheme: light;
 }
 
@@ -38,7 +36,6 @@
     --border: #eff3f4;
     --text: #0f1419;
     --muted: #536471;
-    --pill: rgba(15, 20, 25, 0.1);
     color-scheme: light;
   }
 }
@@ -131,7 +128,6 @@ body {
   top: -48px;
   z-index: 5;
   padding: 8px 14px;
-  border-radius: 999px;
   background: var(--accent);
   color: var(--on-accent);
   text-decoration: none;
@@ -146,7 +142,7 @@ body {
   width: min(100%, calc(var(--sidebar) + var(--main)));
   min-height: 100vh;
   margin-inline: auto;
-  border-inline: 1px solid var(--border);
+  border-right: 1px solid var(--border);
 }
 
 .sidebar-col {
@@ -204,17 +200,11 @@ body {
   width: 100%;
   min-height: 56px;
   padding: 6px 12px;
-  border-radius: 999px;
   color: var(--text);
   font-family: var(--font-display);
   font-size: 20px;
   line-height: 1.15;
   text-decoration: none;
-}
-
-.gm:hover,
-.gm.is-selected {
-  background: var(--pill);
 }
 
 .gm.is-selected .gm-name {
@@ -288,7 +278,6 @@ body {
   margin: 0;
   padding: 8px 12px;
   border: 0;
-  border-radius: 999px;
   background: none;
   color: var(--text);
   font: inherit;
@@ -301,7 +290,7 @@ body {
 
 .theme-toggle:hover,
 .foot-link:hover {
-  background: var(--pill);
+  color: var(--accent-text);
 }
 
 .foot-link svg {
@@ -396,38 +385,38 @@ main {
 .linkbtn {
   display: flex;
   align-items: center;
-  justify-content: center;
-  gap: 8px;
-  min-height: 46px;
-  padding: 10px 18px;
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  background: var(--surface);
-  color: var(--text);
+  justify-content: flex-start;
+  gap: 12px;
+  width: fit-content;
+  max-width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent-text);
   font: inherit;
-  text-align: center;
-  text-decoration: none;
+  text-align: left;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
 }
 
 .btn:hover,
 .linkbtn:hover,
 .social:hover {
-  background: var(--pill);
+  background: none;
 }
 
 .btn-accent {
   display: inline-flex;
   width: fit-content;
   margin-top: 4px;
-  border-color: transparent;
-  background: var(--accent);
-  color: var(--on-accent);
+  background: none;
+  color: var(--accent-text);
   font-weight: 650;
 }
 
 .btn-accent:hover {
-  background: var(--accent);
-  filter: brightness(1.08);
+  background: none;
+  filter: none;
 }
 
 .socials {
@@ -440,12 +429,11 @@ main {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  min-height: 40px;
-  padding: 8px 14px;
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  color: var(--text);
-  text-decoration: none;
+  padding: 0;
+  border: 0;
+  color: var(--accent-text);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
 }
 
 .social svg {
@@ -497,34 +485,27 @@ main {
 }
 
 .badge {
-  display: inline-block;
-  padding: 1px 10px;
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  font-size: 0.92rem;
-  line-height: 1.45;
+  display: inline;
+  padding: 0;
+  border: 0;
+  font-size: inherit;
+  line-height: inherit;
 }
 
 .badge-open {
-  border-color: transparent;
-  background: var(--accent);
-  color: var(--on-accent);
+  background: none;
+  color: var(--accent-text);
+  font-weight: 650;
 }
 
 .game .prose {
   margin-top: 12px;
 }
 
-.linkbtn {
-  justify-content: flex-start;
-  padding: 8px 18px 8px 8px;
-  text-align: left;
-}
-
+.linkbtn,
 .linkbtn.no-img {
-  justify-content: center;
-  padding: 12px 18px;
-  text-align: center;
+  color: var(--text);
+  text-decoration: none;
 }
 
 .linkbtn img {
@@ -543,7 +524,10 @@ main {
 }
 
 .linkbtn-title {
+  color: var(--accent-text);
   font-size: 1.05rem;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
 }
 
 .linkbtn-platform,
