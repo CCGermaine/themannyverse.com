@@ -18,3 +18,10 @@ Work on a branch. `main` deploys. Push `main` only when the owner approves. Neve
 
 ## Verify
 Serve the folder and check 1440, 900, and 390, in dark and light. No horizontal scroll. A broken GM file must log a console error and leave the other GMs up.
+
+## Standard rules
+- Never push to main or master, never force-push, and never deploy, enable timers, or restart services without Christian's explicit yes in chat.
+- Never print, log, or commit secrets or tokens. `.env` and `discord.env` stay untracked.
+- Run `node --test` before reporting done. If a `_handoff/reports/` folder exists, write the report there.
+- Bug-to-lint-rule: when the same bug or mistake shows up a second time, add an automatic check (lint rule, test, or guard script) that fails on it, rather than a note. Show that the check fails on the old code.
+- Keep changes small, one feature per build.
