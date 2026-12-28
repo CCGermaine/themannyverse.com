@@ -1,0 +1,241 @@
+{
+  "site": {
+    "title": "The Mannyverse",
+    "description": "GM Manny runs fantasy and sci-fi tabletop games online, makes hand-inked art and zines, and hosts the Gold & Glory community on Discord.",
+    "url": "https://themannyverse.com/",
+    "background": "#000000",
+    "foreground": "#ffffff",
+    "logo": "assets/white-skull.webp",
+    "icons": {
+      "faviconIco": "favicon.ico",
+      "favicon16": "assets/icons/favicon-16.png",
+      "favicon32": "assets/icons/favicon-32.png",
+      "appleTouchIcon": "assets/icons/apple-touch-icon.png",
+      "icon192": "assets/icons/icon-192.png",
+      "icon512": "assets/icons/icon-512.png",
+      "iconMaskable512": "assets/icons/icon-maskable-512.png",
+      "manifest": "site.webmanifest",
+      "ogImage": "og/og-1200x630.png"
+    }
+  },
+  "wordmark": {
+    "label": "The Mannyverse",
+    "image": "assets/the-mannyverse.webp",
+    "srcset": [
+      { "src": "assets/the-mannyverse-1200.webp", "width": 1200 },
+      { "src": "assets/the-mannyverse.webp", "width": 2230 }
+    ],
+    "width": 2230,
+    "height": 572
+  },
+  "navLinks": [
+    {
+      "id": "community",
+      "label": "Gold & Glory Community on Discord",
+      "url": "https://discord.gg/w74xbPHEC4",
+      "image": "assets/community-goldnglory-ondiscord.webp",
+      "srcset": [
+        { "src": "assets/community-goldnglory-ondiscord-720.webp", "width": 720 },
+        { "src": "assets/community-goldnglory-ondiscord.webp", "width": 1256 }
+      ],
+      "width": 1256,
+      "height": 377,
+      "placement": "stack",
+      "external": true
+    },
+    {
+      "id": "ttrpgs",
+      "label": "TTRPGs on StartPlaying.games",
+      "url": "https://startplaying.games/gm/manny",
+      "image": "assets/ttrpg-startplaying.webp",
+      "srcset": [],
+      "width": 930,
+      "height": 339,
+      "placement": "stack",
+      "external": true
+    },
+    {
+      "id": "art",
+      "label": "Art — Manny-Made (on itch.io)",
+      "url": "https://gm-manny.itch.io/",
+      "image": "assets/art-manny-made.webp",
+      "srcset": [],
+      "width": 458,
+      "height": 350,
+      "placement": "hand-palm",
+      "external": true
+    }
+  ],
+  "artwork": {
+    "creature": {
+      "image": "assets/manny-creature.webp",
+      "srcset": [
+        { "src": "assets/manny-creature-900.webp", "width": 900 },
+        { "src": "assets/manny-creature.webp", "width": 1584 }
+      ],
+      "width": 1584,
+      "height": 2117,
+      "alt": ""
+    },
+    "skull": {
+      "image": "assets/white-skull.webp",
+      "srcset": [],
+      "width": 1238,
+      "height": 1305,
+      "alt": ""
+    },
+    "hand": {
+      "image": "assets/hand-white.webp",
+      "srcset": [
+        { "src": "assets/hand-white-600.webp", "width": 600 },
+        { "src": "assets/hand-white.webp", "width": 804 }
+      ],
+      "width": 804,
+      "height": 1986,
+      "alt": ""
+    }
+  },
+  "animations": {
+    "communityHoverSequence": [
+      { "step": 1, "id": "arrow-anim-1", "image": "assets/arrow-anim-1.webp", "width": 135, "height": 94 },
+      { "step": 2, "id": "arrow-anim-2", "image": "assets/arrow-anim-2.webp", "width": 200, "height": 160 },
+      { "step": 3, "id": "arrow-anim-3", "image": "assets/arrow-anim-3.webp", "width": 200, "height": 249 },
+      { "step": 4, "id": "arrow-anim-4", "image": "assets/arrow-anim-4.webp", "width": 200, "height": 282 },
+      { "step": 5, "id": "eyes-white-skull", "image": "assets/eyes-white-skull.webp", "width": 199, "height": 65 }
+    ],
+    "d20Eye": {
+      "assetDir": "assets/d20",
+      "idleAsset": "assets/eye-roll.webp",
+      "sides": 20,
+      "stepDelaysMs": [28, 30, 32, 36, 42, 48, 56, 66, 80, 98, 122, 155, 198, 255, 340, 460]
+    }
+  },
+  "droppedLinks": [
+    {
+      "label": "Stripe (Pay by card / tips)",
+      "category": "Payment & Tip Portals",
+      "url": "https://book.stripe.com/9B600jblT26f3yY9CD4AU00",
+      "source": "main, manny.md, plate-landing index.html",
+      "reason": "No clickable hand-inked asset yet"
+    },
+    {
+      "label": "PayPal (Tips / payment)",
+      "category": "Payment & Tip Portals",
+      "url": "https://www.paypal.com/ncp/payment/DGEZEC82THVWC",
+      "source": "main, manny.md, plate-landing index.html",
+      "reason": "No clickable hand-inked asset yet"
+    },
+    {
+      "label": "Wise (Bank transfer / tips)",
+      "category": "Payment & Tip Portals",
+      "url": "https://wise.com/pay/me/christiancharlesg3",
+      "source": "main, manny.md, plate-landing index.html",
+      "reason": "No clickable hand-inked asset yet"
+    },
+    {
+      "label": "Instagram",
+      "category": "Social Media",
+      "url": "https://www.instagram.com/christiangermaine/",
+      "source": "main, manny.md, plate-landing index.html",
+      "reason": "No clickable hand-inked asset yet"
+    },
+    {
+      "label": "X (Twitter)",
+      "category": "Social Media",
+      "url": "https://x.com/ChristianCGer",
+      "source": "main, manny.md, plate-landing index.html",
+      "reason": "No clickable hand-inked asset yet"
+    },
+    {
+      "label": "Facebook",
+      "category": "Social Media",
+      "url": "https://www.facebook.com/GMManny82/",
+      "source": "main, manny.md, plate-landing index.html",
+      "reason": "No clickable hand-inked asset yet"
+    },
+    {
+      "label": "GitHub (Repositories)",
+      "category": "Developer & Tool Links",
+      "url": "https://github.com/CCGermaine?tab=repositories",
+      "source": "main, manny.md",
+      "reason": "No clickable hand-inked asset yet"
+    },
+    {
+      "label": "Mythic Dice (GitHub)",
+      "category": "Developer & Tool Links",
+      "url": "https://github.com/CCGermaine/Mythic-Dice",
+      "source": "main content/links.json",
+      "reason": "No clickable hand-inked asset yet"
+    },
+    {
+      "label": "Gold & Glory Discord (alternate invite)",
+      "category": "Community & Contact",
+      "url": "https://discord.gg/nPFzXMuYcN",
+      "source": "plate-landing parked index.html",
+      "reason": "Owner selected https://discord.gg/w74xbPHEC4 for the main Community graphic"
+    },
+    {
+      "label": "Discord open-seats invite",
+      "category": "Community & Contact",
+      "url": "https://discord.gg/WW7VNcGN5s",
+      "source": "main content/links.json",
+      "reason": "No clickable hand-inked asset yet"
+    },
+    {
+      "label": "Email (mailto: placeholder)",
+      "category": "Community & Contact",
+      "url": "mailto:",
+      "source": "manny.md",
+      "reason": "No email address or clickable asset configured yet"
+    },
+    {
+      "label": "Kit newsletter signup form",
+      "category": "Community & Contact",
+      "url": "[Kit form action]",
+      "source": "plate-landing parked index.html",
+      "reason": "Kit embed endpoint not yet created; no clickable asset"
+    },
+    {
+      "label": "Into the Gloaming (Shadowdark)",
+      "category": "Individual Adventure Listings",
+      "url": "https://startplaying.games/adventure/cmhszv63c00lbjr04inzp1wb4?ref=cleydacnf0001mj085hsj86k0",
+      "source": "main content/list.json",
+      "reason": "No individual game-card assets; visitors go via main StartPlaying profile"
+    },
+    {
+      "label": "A Pound of Flesh (Mothership)",
+      "category": "Individual Adventure Listings",
+      "url": "https://startplaying.games/adventure/cmux9kldg008xkz04epoy93o3?ref=cleydacnf0001mj085hsj86k0",
+      "source": "main content/list.json",
+      "reason": "No individual game-card assets; visitors go via main StartPlaying profile"
+    },
+    {
+      "label": "Mythic Bastionland (Fri, Knights/Myths/Seers)",
+      "category": "Individual Adventure Listings",
+      "url": "https://startplaying.games/adventure/cmuii5bfx0086jv041itiapt4?ref=cleydacnf0001mj085hsj86k0",
+      "source": "main content/list.json",
+      "reason": "No individual game-card assets; visitors go via main StartPlaying profile"
+    },
+    {
+      "label": "Mythic Bastionland (Sat, New Company / $5 Learn-to-Play)",
+      "category": "Individual Adventure Listings",
+      "url": "https://startplaying.games/adventure/cmuii6bsh00fzl504ak9smaip?ref=cleydacnf0001mj085hsj86k0",
+      "source": "main content/list.json, manny.md",
+      "reason": "No individual game-card assets; visitors go via main StartPlaying profile"
+    },
+    {
+      "label": "While You Sleep (Shadowdark zine)",
+      "category": "Individual Zines",
+      "url": "https://gm-manny.itch.io/while-you-sleep",
+      "source": "main content/list.json, manny.md",
+      "reason": "Visitors go via main itch.io store link on Art (Manny-Made) for now"
+    },
+    {
+      "label": "Fiddler In The Bush (Shadowdark adventure)",
+      "category": "Individual Zines",
+      "url": "https://gm-manny.itch.io/fiddler-in-the-bush",
+      "source": "main content/list.json, manny.md",
+      "reason": "Visitors go via main itch.io store link on Art (Manny-Made) for now"
+    }
+  ]
+}

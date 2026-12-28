@@ -1,58 +1,147 @@
-<!doctype html>
-<html lang="en" data-theme="dark">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Mannyverse · Online Tabletop Games with GM Manny</title>
-<meta name="description" content="Weekly online Shadowdark, Mothership, and Mythic Bastionland with GM Manny. Strange mysteries, hand-drawn maps, and a community to come home to.">
-<link rel="canonical" href="https://themannyverse.com/">
-<meta property="og:title" content="The Mannyverse · Online Tabletop Games with GM Manny">
-<meta property="og:description" content="Weekly online Shadowdark, Mothership, and Mythic Bastionland with GM Manny. Strange mysteries, hand-drawn maps, and a community to come home to.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://themannyverse.com/">
-<meta property="og:image" content="https://themannyverse.com/og/og-1200x630.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Colored-pencil, ink-hatched portrait of Dolg, a pale green-blue humanoid with a tall rust-orange conical cap, drooping mossy-green hair, pointed ears, and mismatched eyes, one blue and one violet. Heavy-lidded and unimpressed, he rests his chin on a thick hand inside a black circle outline. Beside him: &quot;The Mannyverse. Some games feel cozy. Some feel awful in the best way.&quot;">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#000000">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/fonts/im-fell-english-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<script>
-try {
-  var t = localStorage.getItem("mv-theme");
-  if (t === "light" || t === "dark" || t === "auto") document.documentElement.setAttribute("data-theme", t);
-} catch (e) {}
-</script>
-<link rel="stylesheet" href="/css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Mannyverse</title>
+  <meta name="description" content="GM Manny runs fantasy and sci-fi tabletop games online, makes hand-inked art and zines, and hosts the Gold &amp; Glory community on Discord.">
+  <link rel="canonical" href="https://themannyverse.com/">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:title" content="The Mannyverse">
+  <meta property="og:description" content="GM Manny runs fantasy and sci-fi tabletop games online, makes hand-inked art and zines, and hosts the Gold &amp; Glory community on Discord.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://themannyverse.com/">
+  <meta property="og:image" content="https://themannyverse.com/og/og-1200x630.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico?v=20261228c" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32.png?v=20261228c">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16.png?v=20261228c">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png?v=20261228c">
+  <link rel="manifest" href="/site.webmanifest?v=20261228c">
+  <link rel="preload" as="image" href="assets/the-mannyverse-1200.webp" imagesrcset="assets/the-mannyverse-1200.webp 1200w, assets/the-mannyverse.webp 2230w" imagesizes="(min-width: 48rem) 760px, 92vw" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/manny-creature-900.webp" imagesrcset="assets/manny-creature-900.webp 900w, assets/manny-creature.webp 1584w" imagesizes="(min-width: 48rem) 460px, 56vw" fetchpriority="high">
+  <link rel="stylesheet" href="css/style.css?v=20261228b">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<div class="shell">
-  <div class="sidebar-col">
-    <div class="sidebar">
-      <a class="wordmark" id="wordmark" href="#/manny">
-        <span class="mark-short" id="mark-short" aria-hidden="true">M</span>
-        <span class="mark-long" id="mark-long">The Mannyverse</span>
-      </a>
-      <nav aria-label="GMs">
-        <ul class="gm-list" id="gm-list"></ul>
-      </nav>
-      <div class="sidebar-foot">
-        <button type="button" class="theme-toggle" id="theme-toggle">Dark</button>
-        <div id="foot-links"></div>
-      </div>
+  <a class="skip-link visually-hidden" href="#main-content">Skip to links</a>
+
+  <div class="poster-shell">
+    <div class="poster-canvas">
+      <header class="site-header">
+        <h1 class="wordmark">
+          <img
+            src="assets/the-mannyverse.webp"
+            srcset="assets/the-mannyverse-1200.webp 1200w, assets/the-mannyverse.webp 2230w"
+            sizes="(min-width: 48rem) 760px, 92vw"
+            alt="The Mannyverse"
+            width="2230"
+            height="572"
+            fetchpriority="high"
+          >
+        </h1>
+      </header>
+
+      <main id="main-content" class="poster-stage" tabindex="-1">
+        <!-- Active links mirror content/links.json. Keep both in sync and run `node --test`. -->
+        <nav class="portal-nav" aria-label="Primary">
+          <a class="community-unit" data-frame="0" href="https://discord.gg/w74xbPHEC4" rel="noopener">
+            <img
+              class="community-img"
+              src="assets/community-goldnglory-ondiscord.webp"
+              srcset="assets/community-goldnglory-ondiscord-720.webp 720w, assets/community-goldnglory-ondiscord.webp 1256w"
+              sizes="(min-width: 48rem) 360px, 86vw"
+              alt="Gold &amp; Glory Community on Discord"
+              width="1256"
+              height="377"
+            >
+
+            <span class="arrow-frames" aria-hidden="true">
+              <img class="arrow-frame arrow-frame--1" src="assets/arrow-anim-1.webp" alt="" width="135" height="94">
+              <img class="arrow-frame arrow-frame--2" src="assets/arrow-anim-2.webp" alt="" width="200" height="160">
+              <img class="arrow-frame arrow-frame--3" src="assets/arrow-anim-3.webp" alt="" width="200" height="249">
+              <img class="arrow-frame arrow-frame--4" src="assets/arrow-anim-4.webp" alt="" width="200" height="282">
+            </span>
+
+            <span class="skull-stack" aria-hidden="true">
+              <img
+                class="skull-img"
+                src="assets/white-skull.webp"
+                alt=""
+                width="1238"
+                height="1305"
+              >
+              <img
+                class="skull-eyes"
+                src="assets/eyes-white-skull.webp"
+                alt=""
+                width="199"
+                height="65"
+              >
+            </span>
+          </a>
+
+          <div class="portal-slot portal-slot--ttrpgs">
+            <a class="portal-link" href="https://startplaying.games/gm/manny" rel="noopener">
+              <img
+                src="assets/ttrpg-startplaying.webp"
+                alt="TTRPGs on StartPlaying.games"
+                width="930"
+                height="339"
+              >
+            </a>
+          </div>
+
+          <div class="hand-portal">
+            <img
+              class="hand-art"
+              src="assets/hand-white.webp?v=20261227d"
+              srcset="assets/hand-white-600.webp?v=20261227d 600w, assets/hand-white.webp?v=20261227d 804w"
+              sizes="(min-width: 48rem) 250px, 44vw"
+              alt=""
+              width="804"
+              height="1986"
+            >
+            <a class="palm-link" href="https://gm-manny.itch.io/" rel="noopener">
+              <img
+                src="assets/art-manny-made.webp"
+                alt="Art — Manny-Made (on itch.io)"
+                width="458"
+                height="350"
+              >
+            </a>
+          </div>
+
+          <div class="art-creature">
+            <img
+              class="creature-img"
+              src="assets/manny-creature.webp"
+              srcset="assets/manny-creature-900.webp 900w, assets/manny-creature.webp 1584w"
+              sizes="(min-width: 48rem) 460px, 56vw"
+              alt=""
+              width="1584"
+              height="2117"
+              fetchpriority="high"
+            >
+            <button
+              type="button"
+              class="d20-eye"
+              id="d20-eye"
+              data-state="idle"
+              aria-label="Roll a D20"
+            >
+              <img class="d20-eye-roll" src="assets/eye-roll.webp" alt="" width="106" height="107">
+              <img class="d20-numeral" id="d20-numeral" src="assets/d20/20.webp" alt="" width="90" height="87">
+            </button>
+            <span class="visually-hidden" id="d20-status" aria-live="polite" aria-atomic="true"></span>
+          </div>
+        </nav>
+      </main>
     </div>
   </div>
-  <main id="main">
-    <article class="panel"><p class="muted">Loading…</p></article>
-    <noscript><article class="panel"><h1>The Mannyverse</h1><p>This page needs JavaScript to show the GM list.</p></article></noscript>
-  </main>
-</div>
-<script src="/js/vendor/purify.min.js"></script>
-<script src="/js/vendor/marked.min.js"></script>
-<script src="/js/app.js"></script>
+  <script src="js/community-anim.js?v=20261228b" defer></script>
+  <script src="js/d20-eye.js?v=20261228b" defer></script>
 </body>
 </html>

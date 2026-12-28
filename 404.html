@@ -1,25 +1,44 @@
-<!doctype html>
-<html lang="en" data-theme="dark">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>You've wandered off the map. · The Mannyverse</title>
-<meta name="description" content="Weekly online Shadowdark, Mothership, and Mythic Bastionland with GM Manny. Strange mysteries, hand-drawn maps, and a community to come home to.">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<script>
-try {
-  var t = localStorage.getItem("mv-theme");
-  if (t === "light" || t === "dark" || t === "auto") document.documentElement.setAttribute("data-theme", t);
-} catch (e) {}
-</script>
-<link rel="stylesheet" href="/css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>You've wandered off the map. | The Mannyverse</title>
+  <meta name="description" content="GM Manny runs fantasy and sci-fi tabletop games online.">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="/favicon.ico?v=20261228c" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32.png?v=20261228c">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16.png?v=20261228c">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png?v=20261228c">
+  <link rel="manifest" href="/site.webmanifest?v=20261228c">
+  <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
-<main class="miss" id="main">
-<p class="word">The Mannyverse</p>
-<h1>You've wandered off the map.</h1>
-<p>Whatever was here, something ate it. No known method of recovery has been discovered, yet.</p>
-<p><a class="btn" href="/">Back to the table</a></p>
-</main>
+  <a class="skip-link visually-hidden" href="#main-content">Skip to content</a>
+
+  <div class="miss-page">
+    <header class="miss-header">
+      <div class="wordmark">
+        <a href="/">
+          <img
+            src="/assets/the-mannyverse.webp"
+            srcset="/assets/the-mannyverse-1200.webp 1200w, /assets/the-mannyverse.webp 2230w"
+            sizes="288px"
+            alt="The Mannyverse"
+            width="2230"
+            height="572"
+          >
+        </a>
+      </div>
+    </header>
+
+    <main id="main-content" class="miss-main" tabindex="-1">
+      <h1>You've wandered off the map.</h1>
+      <p>Whatever was here, something ate it. No known method of recovery has been discovered, yet.</p>
+      <a class="miss-cta" href="/">Back to the table</a>
+    </main>
+  </div>
 </body>
 </html>
